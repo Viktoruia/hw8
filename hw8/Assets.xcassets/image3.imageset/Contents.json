@@ -1,0 +1,21 @@
+{
+  "images" : [
+    {
+      "filename" : "28450-grafika-krupnyj_plan-rozovyj-svet-prozrachnost_i_poluprozrachnost-1080x1920.jpg",
+      "idiom" : "universal",
+      "scale" : "1x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "2x"
+    },
+    {
+      "idiom" : "universal",
+      "scale" : "3x"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}
